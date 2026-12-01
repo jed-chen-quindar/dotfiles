@@ -17,7 +17,3 @@ bindkey "$terminfo[kcud1]" history-substring-search-down
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
-# Devcontainer logins. Skipped where the image hasn't defined ca-login and ecr-login.
-(( $+aliases[ca-login] )) && ca-login >/dev/null
-(( $+aliases[ecr-login] )) && ecr-login >/dev/null
